@@ -1,6 +1,6 @@
 # Joseph Adewumi
 
-I build AI tools and full-stack products, and I ship them live. Founder of [Made by Joseph](https://madebyjoseph.com), a web and software studio near Baltimore. Looking for an applied AI or automation engineering role.
+I build AI tools and full-stack products, ship them live, and train and support the people who use them. Founder of [Made by Joseph](https://madebyjoseph.com), a web and software studio near Baltimore. Open to applied AI, automation, implementation and technical support roles.
 
 [Website](https://madebyjoseph.com) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/joseph-adewumi-225a16159)
 
