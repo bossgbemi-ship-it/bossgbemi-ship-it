@@ -53,6 +53,34 @@ Six demos of what I build with AI. The five apps open in your browser with sampl
   </tr>
 </table>
 
+## Tools I built instead of paying for one
+
+When a job needs a tool and the options are a subscription or uploading private files to a stranger's server, I build my own. I use these in my studio, and they are free and open source under MIT.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://abala-mbj.netlify.app"><img src="images/abala.png" alt="Abala after splitting a 541 MB PDF into 46 parts"></a>
+      <h3>Abala</h3>
+      Splits huge PDFs into clean parts, or into text chunks an AI can use. Tested past 500 MB, and the file never leaves your device.<br><br>
+      <a href="https://abala-mbj.netlify.app"><b>Try it</b></a> &nbsp;|&nbsp; <a href="https://github.com/bossgbemi-ship-it/abala">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mura-mbj.netlify.app"><img src="images/mura.png" alt="Mura after shrinking a batch of photos and videos"></a>
+      <h3>Mura</h3>
+      Turns heavy phone photos and videos into small, website-ready files, with location data removed and HTML tags ready to paste.<br><br>
+      <a href="https://mura-mbj.netlify.app"><b>Try it</b></a> &nbsp;|&nbsp; <a href="https://github.com/bossgbemi-ship-it/mura">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Entị</h3>
+      Gives AI systems a way to hear music: tempo, key, chords, sections, separated stems and mix balance, over MCP or a plain web API. Python, and it runs on your own machine.<br><br>
+      <a href="https://github.com/bossgbemi-ship-it/enti"><b>Code and setup</b></a>
+    </td>
+  </tr>
+</table>
+
 ## Client and product work
 
 | | What it is | Look closer |
@@ -70,4 +98,4 @@ Client source code is private. The links show how each system works.
 **Code:** TypeScript, React, Python, SQL, Node.js<br>
 **Platform:** Supabase and Postgres, Netlify, GitHub Actions, Resend
 
-I use AI coding tools every day. Each project here ships with a README that explains the decisions behind it, and the six demos come with tests you can run.
+I use AI coding tools every day. Each project here ships with a README that explains the decisions behind it, and the demos and tools come with tests you can run.
